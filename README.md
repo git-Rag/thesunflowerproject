@@ -33,6 +33,10 @@ containing hundreds of thousands of items.
 > indexing, and presentation**. Your interface should never pause for a remote network round-trip
 > simply to sort or view your personal memories.
 
+**Technical Deep Dive:** For a complete explanation of every runtime, framework, SQLite/FTS5 index,
+cryptographic engine, Tauri/Android native bridge, security control, and UI mechanism used across
+the codebase, see the **[Complete Technology & Implementation Guide](docs/technical-guide.md)**.
+
 ---
 
 ## Table of Contents
@@ -450,6 +454,12 @@ project-sunflower/
 │       └── src/
 │           ├── index.ts          # DTO contracts, schemas, and shared types
 │           └── vault/            # Pure SDV1 AEAD cryptographic engine
+│
+├── docs/
+│   ├── technical-guide.md        # Complete technology & implementation reference
+│   ├── google-setup.md           # Step-by-step BYOC Google Cloud OAuth setup guide
+│   ├── security.md               # Security invariants & threat model
+│   └── vault-format.md           # SDV1 zero-knowledge container specification
 │
 ├── src-tauri/                    # Tauri v2 Rust Desktop Shell
 │   ├── src/lib.rs                # Sidecar process manager, system browser opener
